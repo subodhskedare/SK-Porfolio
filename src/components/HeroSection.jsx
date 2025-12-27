@@ -21,7 +21,7 @@ export const HeroSection = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-          oftware Engineer with strong backend expertise and product mindset. I design scalable systems, build reliable communication platforms, and own production end-to-end. Experienced in Node.js, AWS, and modern React, with real-world impact across consumer platforms serving 100K+ users.
+          Software Engineer with strong backend expertise and product mindset. I design scalable systems, build reliable communication platforms, and own production end-to-end. Experienced in Node.js, AWS, and modern React, with real-world impact across consumer platforms serving 100K+ users.
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">
